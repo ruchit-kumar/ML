@@ -1,124 +1,167 @@
-🩺 Breast Cancer Prediction using Logistic Regression
-📘 Overview
+# User Management Dashboard
 
-This project is a machine learning-based web application that predicts whether a breast tumor is malignant (cancerous) or benign (non-cancerous) based on input features such as mean radius, mean texture, mean perimeter, mean area, and mean smoothness.
+A modern React-based User Management Dashboard that allows users to authenticate, manage user records, perform CRUD operations, search, filter, paginate, and manage multiple users efficiently. This project consumes the DummyJSON REST API to simulate a real-world admin dashboard.
 
-The model uses Logistic Regression from the scikit-learn library and is deployed using a Flask web framework.
+---
 
-🚀 Features
+## 📖 Overview
 
-🧠 Machine Learning Model (Logistic Regression)
+This project was built to practice building a real-world React application similar to an Admin Dashboard used by companies.
 
-🌐 Web Interface built with Flask and HTML/CSS
+The application includes authentication, protected routes, user management, search, filtering, pagination, bulk actions, and responsive layouts while interacting with REST APIs.
 
-📊 Automatic data scaling using StandardScaler
+Although the backend is provided by DummyJSON, the complete frontend application, routing, state management, UI, and API integration were developed using React.
 
-⚙️ Real-time prediction with model confidence score
+---
 
-🧾 Well-structured and easy-to-understand codebase
+## ✨ Features
 
-📂 Project Structure
-cancer-predictor/
-│
-├── static/
-│   └── style.css              # Frontend styling
-├── templates/
-│   ├── index.html             # Input form page
-│   └── result.html            # Prediction result page
-│
-├── model.pkl                  # Trained Logistic Regression model
-├── scaler.pkl                 # Scaler used for feature normalization
-├── train_model.py             # Python script to train and save the model
-├── app.py                     # Flask application file
-├── requirements.txt           # Required dependencies
-└── README.md                  # Project documentation
+### Authentication
+- Login using DummyJSON API
+- Protected Routes
+- Logout functionality
+- Session persistence using Local Storage
 
-⚙️ Installation
-🪄 1. Clone the repository
-git clone https://github.com/<your-username>/cancer-predictor.git
-cd cancer-predictor
+### User Management
+- View all users
+- Add new users
+- Edit existing users
+- Delete individual users
+- View complete user details
+- Bulk select users
+- Delete multiple selected users
 
-🧰 2. Create and activate a virtual environment
-python -m venv venv
-venv\Scripts\activate      # for Windows
-# OR
-source venv/bin/activate   # for macOS/Linux
+### Search & Filters
+- Search users by name
+- Filter users
+- Dynamic filtering options
 
-📦 3. Install dependencies
-pip install -r requirements.txt
+### Pagination
+- Previous / Next navigation
+- Dynamic page size selection
+- Current page indicator
 
+### User Interface
+- Clean dashboard layout
+- Responsive design
+- Loading states
+- Reusable React components
+- Easy navigation
 
-(If requirements.txt is not present, install manually:)
+---
 
-pip install flask scikit-learn pandas numpy
+## 🛠️ Built With
 
-🧮 4. Train the Model
-python train_model.py
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Router DOM
+- Fetch API
+- DummyJSON REST API
+- Vite
 
+---
 
-This will generate:
+## 🔑 Test Login Credentials
 
-model.pkl
+DummyJSON provides demo credentials.
 
-scaler.pkl
+### Username
 
-🌍 5. Run the Flask App
-python app.py
+```
+emilys
+```
 
+### Password
 
-The app will start at:
-👉 http://127.0.0.1:5000
+```
+emilyspass
+```
 
-💻 Usage
+## 🌐 API Used
 
-Enter the required tumor features in the web form.
+DummyJSON
 
-Click Predict.
+https://dummyjson.com/users
 
-View the result:
+Endpoints used include:
 
-🔴 Malignant (Positive) — Cancer detected.
+- Login
+- Get Users
+- Add User
+- Update User
+- Delete User
 
-🟢 Benign (Negative) — No cancer detected.
+---
 
-The model also shows confidence percentage and a motivational message.
+## 📸 Screenshots
 
-📈 Model Details
+### Login Page
 
-Algorithm Used: Logistic Regression
+(Add screenshot here)
 
-Libraries: scikit-learn, pandas, numpy
+---
 
-Accuracy: ~97% on test data
+### Dashboard
 
-Dataset: Breast Cancer Wisconsin (Diagnostic) Dataset (from scikit-learn)
+(Add screenshot here)
 
-🧠 Key Learnings
+---
 
-End-to-end ML pipeline: data preprocessing, model training, and deployment
+### Add User
 
-Building interactive Flask web apps
+(Add screenshot here)
 
-Feature scaling and model persistence using pickle
+---
 
-User interface design for ML prediction systems
+### User Details
 
-🧩 Future Improvements
+(Add screenshot here)
 
-Add more features for better accuracy
+---
 
-Deploy on cloud platforms (Heroku, AWS, or Render)
+## 📚 What I Learned
 
-Include user authentication
+While building this project, I gained hands-on experience with:
 
-Create visual graphs for predictions
+- React Hooks
+- Component-based architecture
+- React Router
+- REST API Integration
+- Authentication
+- Protected Routes
+- CRUD Operations
+- State Management
+- Search & Filtering
+- Pagination
+- Conditional Rendering
+- Form Handling
+- Local Storage
+- Responsive UI Development
 
-👨‍💻 Author
+---
 
-Uttam Akash
+## 🚀 Future Improvements
 
-<img width="1919" height="918" alt="Screenshot 2025-11-07 014538" src="https://github.com/user-attachments/assets/8557ef5d-6cfb-4b2f-9d3a-1602ee67c57d" />
-<img width="1919" height="917" alt="Screenshot 2025-11-07 014607" src="https://github.com/user-attachments/assets/6b8b6d3b-10ef-4f05-bf36-eb2e1adebf2b" />
-<img width="1919" height="925" alt="Screenshot 2025-11-07 014632" src="https://github.com/user-attachments/assets/6d417db5-0d40-4e00-b5a7-09e2ffa57088" />
+- Backend with Node.js & Express
+- Database Integration
+- JWT Authentication
+- User Roles & Permissions
+- Sorting
+- Dark Mode
+- Toast Notifications
+- Form Validation
+- Unit Testing
 
+---
 
+## 👨‍💻 Author
+
+**Ruchit Kumar**
+
+LinkedIn:
+https://linkedin.com/in/ruchit-cs
+
+GitHub:
+https://github.com/ruchitkumar1093
