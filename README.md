@@ -99,7 +99,7 @@ Endpoints used include:
 
 ### Login Page
 
-![Login Page](images/login.png)
+<img src="images/login.png" width="800">
 
 ---
 
