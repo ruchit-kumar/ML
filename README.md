@@ -97,27 +97,33 @@ Endpoints used include:
 
 ## 📸 Screenshots
 
-### Login Page
+### Dashboard
+
+<img src="images/table.png" width="800">
+
+---
+
+### Login
 
 <img src="images/login.png" width="800">
 
 ---
 
-### Dashboard
+### Pagination
 
-(Add screenshot here)
-
----
-
-### Add User
-
-(Add screenshot here)
+<img src="images/pagination.png" width="800">
 
 ---
 
 ### User Details
 
-(Add screenshot here)
+<img src="images/view.png" width="800">
+
+---
+
+### Edit and Add User
+
+<img src="images/form.png" width="800">
 
 ---
 
